@@ -4,12 +4,34 @@
 ### completionPercent: [integer]
 ???
 
+### damagedBlue: [boolean]
+???
+
+### joniHealthBlue: [integer]
+???
+
 ### health: [integer]
 ???
+
+### healthBlue: [integer]
+* Показывает количество живокрови
+* `integer` - Количество живокрови
+
+### heartPieceCollected: [boolean]
+* Взял ли игрок осколок маски
+* `true` - Получил хотя-бы одну за всё время игры
+* `false` - Не одной не получил
+
+### heartPieces: [integer]
+* Показывает количество осколок маски
+* `integer` - Количество осколок маски
 
 ### maxHealth: [integer]
 * Показывает максимальное количество масок
 * `integer` - Количество масок
+
+### maxHealthBase: [integer]
+???
 
 ### openingCreditsPlayed: [boolean]
 ???
