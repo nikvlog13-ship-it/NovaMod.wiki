@@ -1,6 +1,22 @@
 ### awardAllAchievements: [boolean]
 ???
 
+### completionPercent: [integer]
+???
+
+### health: [integer]
+???
+
+### maxHealth: [integer]
+* Показывает максимальное количество масок
+* `integer` - Количество масок
+
+### openingCreditsPlayed: [boolean]
+???
+
+### permadeathMode: [integer]
+???
+
 ### playTime: [float]
 * Показывает время сейва
 * `float` - Время (в секундах)
@@ -10,5 +26,5 @@
 * `integer` - Номер сейва
 
 ### version: [string]
-* _Показывает версию игры_
+* Показывает версию игры
 * `string` - Номер версии
