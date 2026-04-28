@@ -1,6 +1,9 @@
 ### awardAllAchievements: [boolean]
 ???
 
+### blockerHits: [integer]
+???
+
 ### completionPercent: [integer]
 ???
 
@@ -8,6 +11,11 @@
 * Получил ли игрок урон живокрови
 * `true` - Если игрок получил урон, имея маски живокрови
 * `false` - После получения масок живокрови, игрока ещё не ударили
+
+### firstGeo: [boolean]
+* Получил ли игрок хоть одно гео
+* `true` - Получал гео
+* `false` - Не получил не единого гео
 
 ### joniHealthBlue: [integer]
 ???
@@ -57,6 +65,9 @@
 ### playTime: [float]
 * Показывает время сейва
 * `float` - Время (в секундах)
+
+### prevHealth: [boolean]
+???
 
 ### profileId: [integer]
 * Показывает номер сейва в меню
