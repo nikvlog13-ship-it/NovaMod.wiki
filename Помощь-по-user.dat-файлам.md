@@ -5,7 +5,9 @@
 ???
 
 ### damagedBlue: [boolean]
-???
+* Получил ли игрок урон живокрови
+* `true` - Если игрок получил урон, имея маски живокрови
+* `false` - После получения масок живокрови, игрока ещё не ударили
 
 ### joniHealthBlue: [integer]
 ???
@@ -31,6 +33,9 @@
 * `integer` - Количество масок
 
 ### maxHealthBase: [integer]
+???
+
+### maxHealthCap: [integer]
 ???
 
 ### openingCreditsPlayed: [boolean]
